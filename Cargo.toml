@@ -18,7 +18,7 @@ tokio   = ["dep:tokio", "interprocess/tokio"]
 [dependencies]
 interprocess = "2.4"
 log          = "0.4"
-metrics      = "0.24"
+metrics      = "0.25"
 rmp-serde    = "1.3"
 serde        = { version = "1.0", features = ["derive"] }
 thiserror    = "2.0"
@@ -26,7 +26,7 @@ tokio        = { version = "1", features = ["io-util", "macros", "rt-multi-threa
 
 [dev-dependencies]
 ctrlc                       = "3.4"
-metrics-exporter-prometheus = "0.18"
+metrics-exporter-prometheus = "0.19"
 tokio                       = { version = "1", features = ["full"] }
 
 [lints.clippy]
