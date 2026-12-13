@@ -484,7 +484,7 @@ impl Core {
 
     pub fn counter(&self, key: &metrics::Key) -> metrics::Counter {
         if let Some(batch) = &self.batch {
-            return metrics::Counter::from_arc(cell(&batch.counters, key));
+            return metrics::Counter::from_arc(cell::<CounterCell>(&batch.counters, key));
         }
         metrics::Counter::from_arc(Arc::new(ImmediateHandle {
             key: key.clone(),
@@ -495,14 +495,14 @@ impl Core {
 
     pub fn gauge(&self, key: &metrics::Key) -> metrics::Gauge {
         if let Some(batch) = &self.batch {
-            return metrics::Gauge::from_arc(cell(&batch.gauges, key));
+            return metrics::Gauge::from_arc(cell::<GaugeCell>(&batch.gauges, key));
         }
         metrics::Gauge::from_arc(self.immediate(key))
     }
 
     pub fn histogram(&self, key: &metrics::Key) -> metrics::Histogram {
         if let Some(batch) = &self.batch {
-            return metrics::Histogram::from_arc(cell(&batch.histograms, key));
+            return metrics::Histogram::from_arc(cell::<HistogramCell>(&batch.histograms, key));
         }
         metrics::Histogram::from_arc(self.immediate(key))
     }
