@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/butlerx/metrics_ipc_collector/compare/v0.5.1...v0.5.2) (2026-12-13)
+
+
+### Features
+
+* accept metrics 0.24 and 0.25 ([#24](https://github.com/butlerx/metrics_ipc_collector/issues/24)) ([53da056](https://github.com/butlerx/metrics_ipc_collector/commit/53da05644cb273a76a971239de82ba69ca83f3ef))
+
 ## [0.5.1](https://github.com/butlerx/metrics_ipc_collector/compare/v0.5.0...v0.5.1) (2026-09-29)
 
 
